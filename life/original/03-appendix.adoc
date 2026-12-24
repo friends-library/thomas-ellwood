@@ -143,11 +143,11 @@ and give men the more ground to suspect and dislike it.
 
 [.numbered]
 --"`6. You break that great command, which Christ says is the law and the prophets, viz:
-'`All things whatsoever ye would that men should do to you, do ye even so to them.`'
+'`All things whatsoever ye would that men should do to you, do ye even so to them.`'`"
 
 ====
 
-"`In conclusion, he makes the following energetic appeal to persecutors,
+In conclusion, he makes the following energetic appeal to persecutors,
 founded on the well known character and conduct of the persecuted:
 
 "`Ye have known us long; ye have had large experience of us; ye have tried us many ways,
@@ -379,7 +379,7 @@ that our moderation in all things may appear unto all men.
 And let not any deceive and hurt themselves with a false plea,
 saying, '`I will be left to my liberty; I have freedom to do, go, or wear so and so;
 and religion stands not in clothes,`' etc.,
-for that liberty which the worldly spirits leads into, is not indeed the true liberty,
+for that liberty which the worldly spirit leads into, is not indeed the true liberty,
 but is a false and feigned liberty, which leads into true and real bondage.
 And though religion stands not simply in clothes;
 yet true religion stands in that which sets a bound and
@@ -926,7 +926,7 @@ and the Friends thereof cleared from the false charges, foul reproaches,
 and envious cavils, cast upon it and them by George Keith, an apostate from them,
 in two books by him lately published;
 one called '`A true Copy of a Paper delivered into the yearly meeting,`' etc.;
-the other the pretended '`Yearly meeting`'s nameless Bull of Excommunication.`'
+the other the pretended '`Yearly meeting`'s nameless Bull of Excommunication.`'`"
 
 George Keith retained for a short time some adherents,
 consisting of persons who had separated from the Society;
@@ -939,10 +939,10 @@ and gave public notice of a meeting to be held there in the fourth month, 1696,
 "`to discover the Quakers`' errors.`"
 Of this meeting he soon after published a narrative,
 which was followed by a reply from Thomas Ellwood`'s pen, entitled:
-[.book-title]#An Answer to George Keith`'s Narrative of his Proceedings at Turner`'s hall, etc.#,
+[.book-title]#An Answer to George Keith`'s Narrative of his Proceedings at Turner`'s hall, etc.,
 wherein his charges against divers of the people called Quakers,
 in that and another book of his, called Gross Errors, etc., are fairly considered,
-examined and refuted.`"
+examined and refuted.#
 
 The following quotation will give some idea of the character of the meeting.
 
@@ -984,7 +984,7 @@ whereas his narrative itself gives no account of any dispute there,
 nor any thing like it;
 and of that little that was said by any of those few Quakers that were present,
 most was to the people, tending to show them the unreasonableness of his undertaking,
-and desiring them to reserve one ear for the other side.
+and desiring them to reserve one ear for the other side.`"
 ____
 
 George Keith,
@@ -1107,7 +1107,7 @@ and for these divers years in America.`'
 I say, all this considered, how will George Keith,
 upon the charges he now makes against William Penn,
 acquit himself from having been a professed deist,
-all the while he was among the Quakers`'? Yet he himself well knows, that neither he,
+all the while he was among the Quakers? Yet he himself well knows, that neither he,
 nor William Penn, nor any of the Quakers, ever were deists; ever did deny, disown,
 or disbelieve the coming, incarnation, sufferings, and death of Christ,
 as man outwardly in the flesh, his resurrection, ascension, and mediatorship;
@@ -1116,7 +1116,7 @@ by a story he told in his first Narrative, page 38,
 that upon some urging him to give an instance of one
 English Quaker that he ever heard pray to Christ,
 William Penn, being present, said, '`I am an Englishman, and a Quaker;
-and I own I have often prayed to Christ Jesus, even him that was crucified.`'`"
+and I own I have often prayed to Christ Jesus, even him that was crucified.`'
 
 --
 
@@ -1130,9 +1130,9 @@ his last transformation exhibits him in the sacerdotal robes of Episcopal Orthod
 in which character he performed, in 1702,
 an unsuccessful embassy to the western hemisphere,
 with the design of restoring other dissenters to the bosom of the Mother Church.
-After his return, he obtained the living of Elburton parish, in Sussex,
+After his return, he obtained the living of Edburton parish, in Sussex,
 where he continued to maintain a violent opposition against Friends,
-till near the close of his mortal career, which terminated in 1715.
+till near the close of his mortal career, which terminated in 1716.
 
 We find no mention of Thomas Ellwood for some years after his controversy with Keith,
 except that in the course of the years 1701 and 1702,
@@ -1316,7 +1316,7 @@ prefixed to his journal.
 Joseph Wyeth, in describing his character, says: "`He was a man of a comely aspect,
 of a free and generous disposition, of a courteous and affable temper,
 and pleasant conversation; a gentleman, a scholar, a true Christian, an eminent author,
-a good neighbour, and kind friend.`'
+a good neighbour, and kind friend.`"
 
 [.asterism]
 '''
@@ -1370,7 +1370,7 @@ were despised of men and hated of the world.
 Such was the plain language of thou to one, and refusing the hat honour; for which,
 dear Thomas Ellwood suffered not a little in that day,
 as by the following account of his life, more fully appears.
-It were Well, if all who come up in a profession of the blessed truth in this time,
+It were well, if all who come up in a profession of the blessed truth in this time,
 were faithful in these, and in the other branches of its testimony.
 Let all consider, that the neglecting thereof, is in degree,
 strengthening the hands of evil doers, and making void the sufferings of the faithful,
@@ -1497,7 +1497,7 @@ and his cup was often made to overflow.
 We, who were present, being touched with a sense thereof, were comforted;
 being in a travail of spirit for him,
 and did in our measures truly sympathize with him under his affliction.
-And I am fully satisfied he laid down his head in peace with Lord,
+And I am fully satisfied he laid down his head in peace with the Lord,
 and is gathered to his everlasting rest.
 He departed this life the 1st of the third month, 1713,
 about the second hour in the morning, in the seventy-fourth year of his age.
@@ -1538,7 +1538,7 @@ as well as sober and religious, both in the church and in the world,
 being of a free and affable temper and disposition, far from affectation;
 but of a courteous behaviour and graceful carriage to all,
 and very serviceable to and amongst his neighbours:
-he was very near and dear to many of us, who were most ultimately acquainted with him,
+he was very near and dear to many of us, who were most intimately acquainted with him,
 and his memorial is sweet to us.
 His services in our meetings, and in the quarterly meeting for the county of Bucks,
 were very great, and of many years continuance; in which he showed great diligence,
@@ -1563,7 +1563,7 @@ in the parish of Giles-Chalfont, in the county of Bucks, the 4th day of the same
 Signed by appointment of the monthly meeting by us,
 
 [.signed-section-signature]
-George Bowles, Wm. Geimsdall, James Smith, Daniel Whakley,
+George Bowles, Wm. Grimsdall, James Smith, Daniel Wharley,
 Daniel Roberts, Abraham Barber, Thomas Olliffe.
 
 [.alt.centered]
